@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Clipwisp
+GenericName=Region Screenshot to Clipboard
+Comment=Drag a region and copy it straight to the clipboard
+Exec=@BINARY@
+Icon=edit-cut
+Terminal=false
+Categories=Utility;Graphics;
+NoDisplay=false
+StartupNotify=false
+# KWin only lets apps that declare this use its screenshot D-Bus API.
+X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2
