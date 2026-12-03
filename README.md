@@ -43,10 +43,26 @@ straight into a folder in Dolphin.
 
 ## 📦 Install
 
-**Requirements:** KDE Plasma 6 on Wayland, Qt 6, LayerShellQt, CMake and a
-C++17 compiler.
+**Requirements:** KDE Plasma 6 on Wayland.
 
-On Ubuntu / Kubuntu:
+### Option A: prebuilt binary
+
+Grab `clipwisp-<version>-linux-x86_64.tar.gz` from the
+[latest release](https://github.com/narl3yyy-svg/clipwisp/releases/latest), then:
+
+```bash
+tar -xzf clipwisp-*-linux-x86_64.tar.gz
+cd clipwisp-*-linux-x86_64
+./install.sh
+```
+
+Built on Ubuntu 26.04 for x86_64. It needs Qt 6.10 or newer and LayerShellQt,
+which a Plasma 6 desktop on a current distro already has. On other systems,
+build from source.
+
+### Option B: build from source
+
+Needs Qt 6, LayerShellQt, CMake and a C++17 compiler. On Ubuntu / Kubuntu:
 
 ```bash
 sudo apt install cmake g++ qt6-base-dev liblayershellqtinterface-dev python3-dbus
@@ -60,9 +76,10 @@ cd clipwisp
 ./install.sh
 ```
 
-The installer:
+### What the installer does
 
-1. builds Clipwisp into `~/.local/bin/clipwisp`,
+1. installs Clipwisp to `~/.local/bin/clipwisp`, building it first if there is
+   no prebuilt binary,
 2. adds a desktop entry that grants it access to KWin's screenshot interface,
 3. moves <kbd>Meta</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> from Spectacle to
    Clipwisp. Spectacle keeps <kbd>Print</kbd>.
